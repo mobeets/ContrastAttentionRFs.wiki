@@ -1,10 +1,10 @@
 This morning I met with Marlene and Doug to talk about an email I'd sent them earlier, about somehow finding an appropriate way to publish the small bit of insight I gained during my rotation: Reverse correlation with V4 cells, or at least _our_ V4 cells, is not that easy. In particular, after trying 5 or 6 different types of stimuli with full-field noise (think TV static, with binary intensity values), none of them revealed any receptive fields (RFs) larger than a few pixels using linear regression. But when we used sparse noise, i.e., only turning on one pixel in any given frame, the RFs were suddenly huge and beautiful. Here's an example:
 
 Full field noise:
-![](images/SY20151030-hCont-59-zoom.png)
+![](images/SY20151030-hCont-59.png)
 
 Sparse noise: 
-![](images/bigRF.png)
+![](images/sps_cGrid_cell-7.png)
 
 Now, whether the lack of interpretable RFs using full field noise is due to nonlinearities in the cells' responses, like surround suppression, we don't know. The V4 array is pretty foveal so it could just be that the true RFs are very tiny.
 
